@@ -120,5 +120,139 @@ En resumen, una workstation es una computadora diseñada para satisfacer las nec
 Un servidor es una computadora o un sistema de computadoras que proporciona servicios, recursos o datos a otros dispositivos y programas llamados "clientes". Los servidores están diseñados para funcionar de manera continua y confiable, y están configurados para responder a las solicitudes de los clientes, ya sea para almacenar, procesar o distribuir información o recursos.
 # Sesión 3 - Lunes 21 de agosto del 2023:
 
+### Sistema numérico binario: 
+
+El sistema numérico binario es aquel que solo usa 0 y 1, estos son usados comúnmente por la computadoras para poder así realizar su funcionamiento básico.
+
+### Sistema numérico decimal:
+
+ El sistema numérico decimal o base 10, es aquel que usamos nosotros usamos para contar, estos van desde el 0 al 9.
+
+### De Binario a Decimal: 
+
+Para convertir un número binario a decimal, se siguen los siguientes pasos: • Escribe el número binario. Ejemplo: 01010 • Asigna un valor a cada bit del número binario, comenzando con 2^0 para el bit más a la derecha, luego 2^1 para el siguiente bit y así sucesivamente, todo de manera creciente. Ejemplo: 0: 2^4 = 16 1: 2^3 = 8 0: 2^2 = 4 1: 2^1 = 2 0: 2^0 = 1 • Multiplica cada bit por su valor asignado. 0: 2^4 = 16 1: 2^3 = 8 0: 2^2 = 4 1: 2^1 = 2 0: 2^0 = 1 • Suma los resultados obtenidos en el paso anterior, pero tomando en cuenta solo los unos, esto con el fin de obtener el valor decimal equivalente.
+
+Sumando los resultados= 8+2 = 10
+
+Por lo cual, 01010 en binario es igual a 10 en decimal.
+
+### De Decimal a Binario:
+
+Para convertir un decimal a binario, se siguen los siguientes pasos: • Escribe el número que quieras convertir a binario. Ejemplo: 25 • Divide el número decimal entre 2. 25 ÷ 2 = 12 cociente, residuo 1 Toma el cociente de la división y divídelo nuevamente entre 2. 12 ÷ 2 = 6 cociente, residuo 0 • Repite el proceso de dividir cocientes hasta que el cociente sea 0. Toma nota de igual manera de los residuos, ya que son de suma importancia durante este paso. 6 ÷ 2 = 3 cociente, residuo 0 3 ÷ 2 = 1 cociente, residuo 1 1 ÷ 2 = 0 cociente, residuo 1 • Lee los residuos de abajo hacia arriba para obtener la versión binaria del número.
+
+Leyendo los residuos de abajo hacia arriba da: 11001
+
+Por lo cual, 25 en decimal es igual a 11001 en binario.
+
+### ¿Qué es una palabra para un computadora?
+
+En el contexto de la informática, una palabra es una cadena finita de bits que son manejados como un conjunto por la maquina. El tamaño o longitud de una palabra hace referencia al numero de bits contenidos en ella, y es un aspecto muy importante al momento de diseñar una arquitectura de ordenadores.
+
+### ¿Qué es Forkbomb?
+
+Una bomba fork es una forma de ataque del tipo denegación de servicio sobre un computador implementando una operación fork o alguna otra funcionalidad equivalente mediante la cual el proceso es capaz de autorreplicarse. La bomba fork es considerado un wabbit (un tipo de programa malicioso que se multiplica multitud de veces), ya que no se autorreplica de la misma forma que los gusanos o los virus. Su efecto se basa en la suposición de que el numero de programas y procesos que se ejecutan simultáneamente en un ordenador tiene un limite.
+
+## Lo que aprendí y a base de lo que investigue un breve explicación sobre la 3ra sesión:
+
+### Los Sistemas Numéricos en la Informática
+
+En el mundo de la informática, los sistemas numéricos juegan un papel fundamental. Uno de los sistemas más cruciales es el sistema binario, que emplea solo dos dígitos, 0 y 1. Las computadoras utilizan este sistema como su lenguaje básico. Este sistema es la piedra angular de la programación y el procesamiento de datos.
+
+La conversión entre sistemas numéricos es una habilidad esencial. Para convertir un número binario a decimal, asignamos valores a cada bit, comenzando por el bit más a la derecha con 2^0, y luego multiplicamos y sumamos esos valores para obtener el equivalente decimal. Este proceso nos permite traducir datos que las computadoras manejan internamente a un formato que podemos entender.
+
+Por otro lado, cuando necesitamos expresar números decimales en el lenguaje de las computadoras, utilizamos la conversión de decimal a binario. Dividir un número decimal por 2 repetidamente y registrar los residuos en orden inverso nos proporciona la representación binaria de ese número. Esto es esencial para el almacenamiento y procesamiento eficiente de datos en sistemas digitales.
+
+### Además:
+
+En el contexto de la informática, una "palabra" se refiere a una cadena de bits que se maneja como una unidad indivisible. La longitud de una palabra es un aspecto crítico en el diseño de las computadoras, ya que determina la cantidad de información que pueden procesar en un solo ciclo de reloj. Esto influye en la velocidad y eficiencia de la computadora.
+
+### Por último: 
+
+Debemos ser conscientes de las amenazas en el mundo digital. Una de ellas es la "Forkbomb", un tipo de ataque de denegación de servicio que aprovecha la capacidad de un proceso para replicarse. Esto puede llevar al agotamiento de recursos del sistema, lo que afecta negativamente su rendimiento. La seguridad cibernética es crucial para protegerse contra tales amenazas.
+
+### En resumen:
+
+Comprender los sistemas numéricos, las conversiones entre ellos, el concepto de palabras en informática y las amenazas como la Forkbomb es esencial para aprovechar al máximo el potencial de la tecnología digital y garantizar la seguridad de nuestros sistemas y datos.
+
+
+
+
+<a href="https://ibb.co/g7pz4JG"><img src="https://i.ibb.co/g7pz4JG/20230910-185610.jpg" alt="20230910-185610" border="0"></a>
+<a href="https://ibb.co/pdh9Lks"><img src="https://i.ibb.co/pdh9Lks/20230910-185551.jpg" alt="20230910-185551" border="0"></a>
+
+# Sesión 4 Miércoles 23 de agosto:
+### Repaso de los componentes básicos de una computadora:
+
+### Hardware y Software:
+
+Hardware: Son las partes físicas de una computadora, como pantalla, teclado y procesador.
+
+Software: Es la parte intangible que permite que la computadora funcione, incluyendo programas y sistemas operativos.
+
+### Partes de una computadora:
+
+Algunas partes clave incluyen la pantalla, teclado, bocinas, procesador y mouse.
+
+La memoria RAM almacena datos temporalmente, mientras que la NIC permite la conexión a redes.
+
+La tarjeta de audio controla el sonido, y la tarjeta gráfica mejora la salida de video.
+
+El disco duro puede ser MDD (mecánico) o SSD (estado sólido).
+
+La motherboard conecta todos los componentes, y la fuente de poder suministra energía.
+
+Ventiladores y disipadores mantienen la temperatura adecuada.
+
+El software, como el sistema operativo, es esencial para el funcionamiento.
+
+### Diferencia entre lenguajes compilados e interpretados:
+
+La principal diferencia entre los lenguajes de programación compilados y los interpretados radica en cómo se traduce y ejecuta el código fuente escrito por un programador:
+
+##  Lenguajes Compilados:
+
+### Proceso de Traducción:
+
+En los lenguajes compilados, el código fuente se traduce por completo en un archivo ejecutable (o código objeto) por un programa llamado "compilador" antes de que se ejecute el programa. Este archivo ejecutable contiene código de máquina directamente entendible por la computadora.
+
+### Eficiencia: 
+
+Debido a que el código se traduce previamente, los programas compilados tienden a ser más eficientes en términos de velocidad de ejecución. Esto significa que, en general, son más rápidos.
+
+### Errores:
+
+Los errores de programación se detectan durante la etapa de compilación, lo que significa que el programa no se ejecutará si contiene errores. Esto puede ser útil para detectar problemas antes de la ejecución.
+
+Ejemplos: Lenguajes compilados conocidos incluyen C, C++, Rust y Swift.
+
+## Lenguajes Interpretados:
+
+### Proceso de Traducción: 
+
+En los lenguajes interpretados, el código fuente se traduce línea por línea o instrucción por instrucción en tiempo real por otro programa llamado "intérprete". No se crea un archivo ejecutable independiente.
+
+### Eficiencia: 
+
+Los programas interpretados generalmente son más lentos en comparación con los programas compilados, ya que la traducción ocurre en tiempo de ejecución.
+
+### Errores:
+
+Los errores de programación se detectan durante la ejecución, lo que significa que el programa puede seguir ejecutándose a pesar de encontrar errores. Esto puede llevar a problemas inesperados durante la ejecución.
+
+### Ejemplos: 
+
+Lenguajes interpretados populares incluyen Python, JavaScript, Ruby y PHP.
+
+### En resumen:
+
+La principal diferencia entre los lenguajes compilados y los interpretados es el momento en que se traduce el código fuente y cómo se ejecuta. Los lenguajes compilados se traducen por completo antes de la ejecución y tienden a ser más eficientes, mientras que los lenguajes interpretados se traducen y ejecutan línea por línea en tiempo real, lo que los hace más flexibles pero generalmente más lentos. La elección entre uno u otro depende de las necesidades del proyecto y las preferencias del desarrollador.
+
+
+
+
+
+
+
+
 
 
