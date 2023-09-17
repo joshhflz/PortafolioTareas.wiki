@@ -243,15 +243,196 @@ Los errores de programación se detectan durante la ejecución, lo que significa
 
 Lenguajes interpretados populares incluyen Python, JavaScript, Ruby y PHP.
 
-### En resumen:
+## En resumen:
 
 La principal diferencia entre los lenguajes compilados y los interpretados es el momento en que se traduce el código fuente y cómo se ejecuta. Los lenguajes compilados se traducen por completo antes de la ejecución y tienden a ser más eficientes, mientras que los lenguajes interpretados se traducen y ejecutan línea por línea en tiempo real, lo que los hace más flexibles pero generalmente más lentos. La elección entre uno u otro depende de las necesidades del proyecto y las preferencias del desarrollador.
 
+## ¿Qué es acarreo?
+
+ refiere generalmente a un concepto utilizado en aritmética binaria y operaciones de bits. El acarreo ocurre cuando una operación aritmética (como la suma o la resta) entre dos números binarios produce un resultado que no puede representarse completamente en un solo bit o posición, por lo que parte del resultado se "acarrea" o se lleva a la siguiente posición de bits.
+
+El acarreo se utiliza comúnmente en las siguientes operaciones binarias:
+
+Suma binaria: Cuando se suma dos números binarios, un acarreo puede ocurrir cuando la suma de dos bits en una posición determinada es igual a 2 o más. En este caso, se coloca un bit en la posición actual y el exceso se acarrea a la siguiente posición de bits.
+
+Por ejemplo, al sumar 1 (01 en binario) y 1 (01 en binario) en una suma binaria, obtendrás un resultado de 10 en binario, donde hay un acarreo de 1 al siguiente bit.
+
+Resta binaria con préstamo: En la resta binaria, si el número que estás restando es mayor que el número del cual lo estás restando, puede ocurrir un préstamo o acarreo. Esto implica tomar prestado un bit de la posición siguiente.
+
+Por ejemplo, al restar 3 (11 en binario) de 5 (101 en binario), se produce un préstamo o acarreo, lo que resulta en 10 en binario como respuesta.
+
+## En resumen
+En resumen, el concepto de "acarreo" en aritmética binaria y operaciones de bits es fundamental para garantizar la precisión en los cálculos digitales. Ocurre cuando una operación aritmética produce un resultado que no puede representarse completamente en un solo bit, lo que requiere llevar una parte del resultado a la siguiente posición de bits. Esto se utiliza comúnmente en sumas binarias cuando la suma de dos bits es igual o mayor a 2, y en restas binarias cuando se necesita tomar prestado un bit de la posición siguiente. El concepto de acarreo es esencial en la computación y en sistemas digitales, ya que permite realizar operaciones aritméticas de manera correcta y eficiente.
+
+### Solicitar al usuario que ingrese dos números
+numero1 = float(input("Ingrese el primer número: "))
+numero2 = float(input("Ingrese el segundo número: "))
+
+### Realizar la suma
+resultado = numero1 + numero2
+
+### Mostrar el resultado
+print(f"La suma de {numero1} y {numero2} es igual a {resultado}")
+
+Este código primero solicita al usuario que ingrese dos números, luego realiza la suma de esos números y finalmente muestra el resultado en la pantalla. El uso de float() se debe a que permite manejar números decimales, lo que hace que el código sea más versátil para trabajar con números enteros o decimales.
+
+### C - Código de Clase.
+#include stdio.h
+void main()
+c
+2
+int resultado;
+int numero1;
+int numero2;
+numero1= 2;
+numero2= 3;
+resultado= numero1 + numero2;
+printf ("%d", resultado);
+return; 3
+Jupyter.org (print = muestra alguna información, input = deja ingresar datos al usuario)
+numero1= 2
+
+numero2= 3
+
+resultado= numero1 + numero2
+
+print(resultado)
+
+5
+
+numero1= input()
+
+numero2= input()
+
+print(int(numero1 + int(numero2)
+
+print(resultado)
+
+print(int(input()) + int(input())
 
 
+<a href="https://ibb.co/mNQLLB3"><img src="https://i.ibb.co/XYmhh4q/IMG-20230828-WA0014.jpg" alt="IMG-20230828-WA0014" border="0"></a>
+
+### Tarea: Realizar un script en Python que convierta de decimal a binario y de binario a decimal. Subir a repositorio de evidencias. Para el 30/08/2023.
+
+# Sesión 5- Lunes 28 de agosto del 2023:
+
+### Repaso de conversión decimal a binario, con método de cociente y residuo.
+
+## HARDCODE
+Cuando se menciona "hardcode" en programación, se refiere a la práctica de incluir valores o datos directamente en el código fuente en lugar de obtenerlos de manera dinámica o de fuentes externas como archivos de configuración o entrada del usuario. Esto significa que los valores están "duros" o fijos en el código y no se pueden cambiar sin modificar el código en sí.
+
+## ¿Qué es scrypt?
+
+Scrypt es especialmente conocida por su uso en el contexto de almacenamiento de contraseñas, donde ayuda a proteger las contraseñas almacenadas en bases de datos contra ataques de fuerza bruta y de diccionario. La función Scrypt utiliza una combinación de uso intensivo de CPU y memoria para hacer que los ataques de fuerza bruta sean más costosos y lentos en términos de recursos computacionales.
+
+### Algoritmo a mano en la clase:
+
+1. Obtener el # (numero) decimal
+
+2. Dividir entre 2
+
+ -Cociente
+
+ -Residuo
+
+3.Hasta que cociente sea = 1
+
+4.Invertir (el resultado)
+
+5.Imprimir
+
+Diagrama de Flujo (Dibujo completo en la libreta)
+
+Estructuras de control de flujo (ambas son condiciones):
+
+### FOR & WHILE
+
+## Código hecho en clase:
+
+<a href="https://ibb.co/vDwVW1T"><img src="https://i.ibb.co/Fnxm16y/20230828-120332.jpg" alt="20230828-120332" border="0"></a>
 
 
+## Investigar sobre la Algebra Booleana y sus Operadores Lógicos:
 
+La Álgebra Booleana es una rama de la matemática y la lógica que se basa en el álgebra y la teoría de conjuntos, y que se utiliza para analizar y simplificar expresiones y operaciones lógicas en la teoría de la computación, la electrónica digital, la programación, y otros campos relacionados. Esta álgebra es fundamental para la representación y manipulación de información lógica en sistemas digitales y en la lógica proposicional.
+
+Los operadores lógicos son elementos clave en la Álgebra Booleana y se utilizan para realizar operaciones lógicas en expresiones que involucran variables booleanas, que pueden tomar uno de dos valores posibles: verdadero (1) o falso (0). Aquí están los operadores lógicos más comunes:
+
+###  NOT (NO):
+ También conocido como el operador de negación, se representa con el símbolo "~" o "¬" en algunas notaciones. Cambia el valor de una variable booleana de verdadero a falso o de falso a verdadero. Por ejemplo, ~A significa "no A".
+| A | NOT A |
+|---|-------|
+| 0 | 1 |
+| 1 | 0 |
+
+Cuando la variable A es 0 (falso), la negación (NOT A) es 1 (verdadero), y cuando la variable A es 1 (verdadero), la negación (NOT A) es 0 (falso). El operador NOT simplemente cambia el valor de verdad de la variable de entrada.
+
+### AND (Y): 
+Representado con el símbolo "&" o "∧", el operador AND toma dos variables booleanas y produce un resultado verdadero (1) si ambas variables son verdaderas. Su tabla de verdad es: 
+
+| A | B | A AND B |
+|---|---|---------|
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
+
+### OR (O): 
+Representado con el símbolo "|" o "∨", el operador OR toma dos variables booleanas y produce un resultado verdadero (1) si al menos una de las variables es verdadera. Su tabla de verdad es:
+| A | B | A OR B |
+|---|---|--------|
+| 0 | 0 |   0    |
+| 0 | 1 |   1    |
+| 1 | 0 |   1    |
+| 1 | 1 |   1    |
+
+## XOR (O Exclusivo): 
+Representado con el símbolo "^" o "⊕", el operador XOR toma dos variables booleanas y produce un resultado verdadero (1) si una de las variables es verdadera pero no ambas. Su tabla de verdad es:
+| A | B | A XOR B |
+|---|---|---------|
+| 0 | 0 |  0 |
+| 0 | 1 |  1 |
+| 1 | 0 |  1 |
+| 1 | 1 |  0 |
+
+## NAND (NO Y):
+ El operador NAND es la negación de la operación AND. Produce un resultado falso (0) si ambas variables son verdaderas, y verdadero (1) en cualquier otro caso. Su tabla de verdad es la negación de la tabla de verdad de AND.
+| A | B | A NAND B |
+|---|---|----------|
+| 0 | 0 |     1    |
+| 0 | 1 |     1    |
+| 1 | 0 |     1    |
+| 1 | 1 |     0    |
+
+En la tabla de verdad de NAND, el resultado es 1 (verdadero) en todos los casos excepto cuando ambas variables A y B son 1 (verdadero). En ese caso, el resultado es 0 (falso).
+
+## NOR (NO O): 
+El operador NOR es la negación de la operación OR. Produce un resultado falso (0) si al menos una de las variables es verdadera, y verdadero (1) en cualquier otro caso. Su tabla de verdad es la negación de la tabla de verdad de OR.
+| A | B | A NOR B |
+|---|---|---------|
+| 0 | 0 |    1    |
+| 0 | 1 |    0    |
+| 1 | 0 |    0    |
+| 1 | 1 |    0    |
+
+Estas tablas de verdad muestran cómo funcionan los operadores lógicos NAND y NOR. NAND produce un resultado verdadero excepto cuando ambas entradas son verdaderas, mientras que NOR produce un resultado verdadero solo cuando ambas entradas son falsas. Ambos operadores son utilizados en lógica digital y circuitos electrónicos para realizar funciones lógicas específicas.
+
+La Álgebra Booleana y sus operadores lógicos son esenciales en la programación, la electrónica digital, la teoría de circuitos, el diseño de algoritmos, la inteligencia artificial y muchos otros campos donde se maneja información lógica. Estas herramientas permiten la manipulación y el análisis de expresiones y funciones lógicas de manera sistemática y precisa.
+
+### Tarea: Realizar un menú en Python que permita elegir las opciones de:
+
+1.Convertir de binario a decimal
+2.Convertir de decimal a binario
+3.Multiplicar
+4.Dividir
+5.Sumar
+6.Restar
+7.Salir
+
+### Para el 1/09/2023
+
+# Sesión 6- Miércoles 30 de agosto del 2023
 
 
 
