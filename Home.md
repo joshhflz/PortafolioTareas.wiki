@@ -76,7 +76,7 @@ Pantalla: Una pantalla es un dispositivo visual que muestra imágenes, texto o i
 
 
 
-# INVESTIGAR QUE ES WORKSTATION, MARKDOWN Y SERVIDOR
+### INVESTIGAR QUE ES WORKSTATION, MARKDOWN Y SERVIDOR
 ### ¿QUÉ ES MARKDOWN?
 Markdown es un lenguaje de marcado ligero diseñado para formatear texto de una manera que sea fácil de leer y escribir, y que al mismo tiempo sea fácil de convertir a HTML u otros formatos de presentación. Fue creado por John Gruber y Aaron Swartz en 2004.
 
