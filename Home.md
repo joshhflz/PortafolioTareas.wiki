@@ -440,6 +440,10 @@ La Álgebra Booleana y sus operadores lógicos son esenciales en la programació
 -OR: A v B
 
 -NOT: ~A
+## Tres propiedades de Algebra de Boole:
+### Conmutativa: A + B = B + A y A · B = B · A
+### Asociativas: (A · B) · C = A · ( B · C)
+### Distributivas: A · (B + C) = (A · B) + (A · C) y A + (B · C) = (A + B) · (A + C)
 ### Concepto de puertas lógicas:
 
 Las compuertas lógicas son componentes fundamentales en la electrónica digital y la lógica booleana. Estas compuertas son dispositivos electrónicos o circuitos que realizan operaciones lógicas básicas en señales binarias, que pueden tomar uno de dos valores posibles: verdadero (1) o falso (0). Las compuertas lógicas son la base para la construcción de circuitos digitales más complejos y son esenciales en la informática, la electrónica y la tecnología en general. Aquí tienes un concepto detallado de las compuertas lógicas:
@@ -563,10 +567,88 @@ Es importante tener en cuenta que estos son solo ejemplos de circuitos integrado
 
 # Sesión 7 - Lunes 4 de Septiembre del 2023:
 
+## Hubo un repaso de las tablas de verdad que vimos en las clases pasada.
+
+### Desarrollo de la tabla de verdad de esta expresión (A + B)C + (ABC) :
+
+| A | B | C | A + B | (A+B)C | AB | ABC | S|
+|---|---|---|-------|--------|----|-----|--| 
+|0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+|0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+|0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+|0 | 1 | 1 | 1 | 1 | 0 | 0 | 1 |
+|1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+|1 | 0 | 1 | 1 | 1 | 0 | 0 | 1 |
+|1 | 1 | 0 | 1 | 0 | 1 | 0 | 0 |
+|1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+### Se realizo el circuito completo de la expresión (A + B)C + (ABC), apunte en la libreta.
+
+### Se desarrollo la tabla de verdad de la expresión A+B+CD (cuenta con línea recta arriba, de igual manera la S de la tabla) :
 
 
+<html>
+<body>
+<!--StartFragment-->
+
+A | B | C | D | A + B | CD | AB + CD | S
+-- | -- | -- | -- | -- | -- | -- | --
+0 | 0 | 0 | 0 | 0 | 0 | 0 | 1
+0 | 0 | 0 | 1 | 0 | 0 | 0 | 1
+0 | 0 | 1 | 0 | 0 | 0 | 0 | 1
+0 | 0 | 1 | 1 | 0 | 1 | 1 | 0
+0 | 1 | 0 | 0 | 1 | 0 | 1 | 0
+0 | 1 | 0 | 1 | 1 | 0 | 1 | 0
+0 | 1 | 1 | 0 | 1 | 0 | 1 | 0
+0 | 1 | 1 | 1 | 1 | 1 | 1 | 0
+1 | 0 | 0 | 0 | 1 | 0 | 1 | 0
+1 | 0 | 0 | 1 | 1 | 0 | 1 | 0
+1 | 0 | 1 | 0 | 1 | 0 | 1 | 0
+1 | 0 | 1 | 1 | 1 | 1 | 1 | 0
+1 | 1 | 0 | 0 | 1 | 0 | 1 | 0
+1 | 1 | 0 | 1 | 1 | 0 | 1 | 0
+1 | 1 | 1 | 0 | 1 | 0 | 1 | 0
+1 | 1 | 1 | 1 | 1 | 1 | 1 | 0
+
+<!--EndFragment-->
+</body>
+</html>
+
+### Se realizo el circuito completo de la expresión A+B+CD (cuenta con línea recta arriba) , apunte en la libreta.
+
+### TAREA : Resolver la expresión AB + CD + ABCD + A (cuenta con línea recta arriba ambas expresiones, la primera tiene doble)
+
+### Debe contar con:
+
+Tablas de verdad
+Diagrama
+Circuito en el Proton Board
+
+Entrega 06/09/2023
+
+# Sesión 8 -Miércoles 6 de septiembre del 2023
+
+### Repaso de la tarea anterior
+
+### Lectura de los flyers de Github
+
+### El componente 7485 permite introducir 4 dígitos
+
+### Tarea para la próxima clase: Sumador de 4 bits (dígitos) en el Proton Board, con compuertas lógicas básicas.
 
 
+<a href="https://ibb.co/vdH0Q80"><img src="https://i.ibb.co/hdy3Zv3/Captura-de-Tarea-990.png" alt="Captura-de-Tarea-990" border="0"></a>
+
+
+# Sesión 9 -Lunes 11 de septiembre del 2023:
+
+### Se realizo una dinámica para evaluar al grupo.
+
+# Sesión 10 -Miércoles 13 de septiembre del 2023:
+
+##No hubo sesión
+
+# Sesión 11 -Lunes 18 de septiembre del 2023:
 
 
 
