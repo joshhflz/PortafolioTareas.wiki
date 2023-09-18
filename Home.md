@@ -434,6 +434,139 @@ La Álgebra Booleana y sus operadores lógicos son esenciales en la programació
 
 # Sesión 6- Miércoles 30 de agosto del 2023
 
+###Símbolos de OR, AND y NOT
+-AND: A ^ B
+
+-OR: A v B
+
+-NOT: ~A
+### Concepto de puertas lógicas:
+
+Las compuertas lógicas son componentes fundamentales en la electrónica digital y la lógica booleana. Estas compuertas son dispositivos electrónicos o circuitos que realizan operaciones lógicas básicas en señales binarias, que pueden tomar uno de dos valores posibles: verdadero (1) o falso (0). Las compuertas lógicas son la base para la construcción de circuitos digitales más complejos y son esenciales en la informática, la electrónica y la tecnología en general. Aquí tienes un concepto detallado de las compuertas lógicas:
+
+Función Principal: Las compuertas lógicas realizan operaciones lógicas sobre las señales de entrada y producen una salida basada en reglas predefinidas. Estas reglas se derivan de la lógica booleana, que se basa en los principios de verdad y falsedad.
+
+Tipos Principales de Compuertas Lógicas: Existen varios tipos de compuertas lógicas, siendo las más comunes las siguientes:
+
+Compuerta AND: Produce una salida verdadera (1) solo si todas sus entradas son verdaderas (1).
+
+Compuerta OR: Produce una salida verdadera (1) si al menos una de sus entradas es verdadera (1).
+
+Compuerta NOT: Invierte la entrada, es decir, produce una salida verdadera (1) si la entrada es falsa (0), y viceversa.
+
+Compuerta XOR (O Exclusivo): Produce una salida verdadera (1) si una, y solo una, de sus entradas es verdadera (1).
+
+Compuerta NAND: Es la negación de la operación AND; produce una salida falsa (0) si todas sus entradas son verdaderas (1).
+
+Compuerta NOR: Es la negación de la operación OR; produce una salida falsa (0) si al menos una de sus entradas es verdadera (1).
+
+### Representación Símbolos: 
+Cada tipo de compuerta lógica se representa mediante un símbolo específico en los diagramas de circuitos electrónicos. Estos símbolos suelen ser estándar y se utilizan para representar visualmente las operaciones lógicas que realiza la compuerta.
+
+### Tablas de Verdad:
+ Cada tipo de compuerta tiene una tabla de verdad asociada que describe su comportamiento. Estas tablas muestran todas las posibles combinaciones de entradas y la salida correspondiente para cada combinación. Las tablas de verdad son fundamentales para entender y diseñar circuitos lógicos.
+
+### Aplicaciones: 
+Las compuertas lógicas se utilizan para construir circuitos digitales, como sumadores, multiplexores, decodificadores y registros, que a su vez se utilizan en dispositivos electrónicos como computadoras, teléfonos móviles, electrodomésticos, sistemas de control y mucho más.
+
+### Escalabilidad: 
+Las compuertas lógicas pueden conectarse en serie o en paralelo para realizar operaciones más complejas. Esto permite la construcción de circuitos digitales que pueden realizar tareas sofisticadas.
+### Tecnologías de Implementación:
+Las compuertas lógicas pueden implementarse físicamente mediante tecnologías electrónicas, como transistores, circuitos integrados o incluso relés. También se pueden emular a través del software en computadoras.
+
+### ¿Qué es un circuito? 
+Un circuito se refiere a un conjunto de componentes eléctricos interconectados que permiten el flujo de corriente eléctrica y la realización de tareas específicas. Los circuitos se utilizan en una amplia variedad de aplicaciones en la electrónica y la electricidad, desde simples interruptores de luz en una casa hasta complejos circuitos integrados en dispositivos electrónicos avanzados. Aquí hay una descripción más detallada de los circuitos:
+
+### Componentes del Circuito: 
+Un circuito consta de varios componentes eléctricos, que pueden incluir resistencias, condensadores, inductores, transistores, diodos, cables conductores, fuentes de energía (como baterías o fuentes de alimentación), interruptores y más. Estos componentes se conectan de manera específica para realizar una función deseada.
+
+### Flujo de Corriente Eléctrica:
+ Los circuitos permiten el flujo controlado de corriente eléctrica. La corriente fluye desde una fuente de energía a través de los componentes y regresa a la fuente de energía en un bucle cerrado.
+
+### Diagramas de Circuitos: 
+Los circuitos se representan típicamente mediante diagramas de circuitos. Estos diagramas utilizan símbolos estándar para representar los componentes y las conexiones entre ellos. Los diagramas de circuitos son esenciales para comprender la estructura y el funcionamiento de un circuito.
+
+### Funciones de los Circuitos: 
+Los circuitos pueden realizar una amplia variedad de funciones, desde amplificación de señales eléctricas, generación de ondas, conversión de energía, procesamiento de datos hasta control de dispositivos. Cada circuito está diseñado para cumplir una tarea específica.
+
+### Tipos de Circuitos: 
+Los circuitos se pueden clasificar en varias categorías según su función y complejidad. Algunos ejemplos incluyen:
+
+### Circuitos analógicos:
+ Manipulan señales eléctricas que varían de manera continua, como las señales de audio.
+
+### Circuitos digitales:
+ Manipulan señales eléctricas que son discretas y se representan en forma binaria (0 o 1). Estos son fundamentales en la electrónica digital y la informática.
+
+### Circuitos de potencia: 
+Diseñados para manejar altas corrientes y voltajes para controlar dispositivos de alto consumo de energía, como motores eléctricos.
+
+### Circuitos integrados: 
+Son circuitos complejos que contienen múltiples componentes en un solo chip de silicio, comúnmente utilizados en dispositivos electrónicos modernos.
+
+### Leyes y Principios:
+ La electrónica se basa en leyes y principios fundamentales, como la Ley de Ohm, que describe la relación entre la corriente, la resistencia y el voltaje en un circuito.
+
+### Diseño de Circuitos:
+ El diseño de circuitos implica la selección adecuada de componentes, la disposición de conexiones y la consideración de factores como la eficiencia, la estabilidad y la seguridad eléctrica.
+
+### Aplicaciones: 
+Los circuitos se utilizan en una amplia gama de aplicaciones, que incluyen electrónica de consumo (como teléfonos móviles y computadoras), electrónica de potencia (como sistemas de alimentación eléctrica), electrónica médica, control industrial, comunicaciones, entretenimiento y más.
+
+### Tablas de Leyes Fundamentales (AND, OR Y NOT)
+| OR |
+|----|
+|A + 0 = A |
+|A + 1 = 1 |
+|A + A = A |
+|A + A = A |
+
+| AND |
+|-----|
+|A . 0 = 0|
+|A . 1 = A|
+|A . A = A|
+|A . Ã = 0|
+
+| NOT |
+|-----|
+|Ã = A|
+
+### Tarea: Investigar cual es el circuito integrado de los operadores AND, OR y NOT:
+
+### Los circuitos integrados 
+(CI) que implementan los operadores lógicos AND, OR y NOT en la electrónica digital son comunes y se utilizan en una amplia variedad de aplicaciones. Aquí tienes información sobre los circuitos integrados más conocidos para cada uno de estos operadores:
+
+## Compuerta AND (74HC08):
+### Nombre del CI: 
+74HC08.
+### Función: 
+Este circuito integrado es una compuerta lógica AND cuádruple de dos entradas. Contiene cuatro compuertas AND independientes, cada una con dos entradas (A y B) y una salida (Y). La salida de cada compuerta AND es verdadera (1) si y solo si ambas entradas son verdaderas (1).
+### Ejemplo de Fabricante: 
+Texas Instruments, NXP Semiconductors y otros fabricantes producen versiones de la serie 74HC08.
+## Compuerta OR (74HC32):
+### Nombre del CI:
+ 74HC32.
+### Función: 
+Este circuito integrado es una compuerta lógica OR cuádruple de dos entradas. Contiene cuatro compuertas OR independientes, cada una con dos entradas (A y B) y una salida (Y). La salida de cada compuerta OR es verdadera (1) si al menos una de las entradas es verdadera (1).
+### Ejemplo de Fabricante: 
+Al igual que en el caso anterior, Texas Instruments, NXP Semiconductors y otros fabricantes producen versiones de la serie 74HC32.
+## Compuerta NOT (74HC04):
+### Nombre del CI:
+74HC04.
+### Función:
+ Este circuito integrado es un inversor hexagonal, lo que significa que contiene seis inversores independientes. Cada inversor toma una sola entrada (A) y produce una salida (Y) que es la negación de la entrada.
+### Ejemplo de Fabricante: 
+Varios fabricantes producen la serie 74HC04, incluyendo Texas Instruments y NXP Semiconductors.
+
+Es importante tener en cuenta que estos son solo ejemplos de circuitos integrados que implementan compuertas lógicas AND, OR y NOT. Existen muchas otras series de circuitos integrados que realizan estas funciones, y la elección de un CI específico depende de las necesidades del diseño y la aplicación particular. Los CIs mencionados son solo ejemplos de los tipos más comunes utilizados en la electrónica digital.
+
+# Sesión 7 - Lunes 4 de Septiembre del 2023:
+
+
+
+
+
 
 
 
