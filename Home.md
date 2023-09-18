@@ -646,7 +646,7 @@ Entrega 06/09/2023
 
 # Sesión 10 -Miércoles 13 de septiembre del 2023:
 
-##No hubo sesión
+## No hubo sesión
 
 # Sesión 11 -Lunes 18 de septiembre del 2023:
 
