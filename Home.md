@@ -434,7 +434,7 @@ La Álgebra Booleana y sus operadores lógicos son esenciales en la programació
 
 # Sesión 6- Miércoles 30 de agosto del 2023
 
-###Símbolos de OR, AND y NOT
+### Símbolos de OR, AND y NOT
 -AND: A ^ B
 
 -OR: A v B
