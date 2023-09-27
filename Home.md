@@ -650,5 +650,17 @@ Entrega 06/09/2023
 
 # Sesión 11 -Lunes 18 de septiembre del 2023:
 
+### 
 
+# Sesión 12 - miércoles 20 de septiembre del 2023:
+###  Hubo examen 
+
+# PARCIAL 2 
+
+# Sesión 13 - Lunes 25 de septiembre del 2023:
+### Vimos muchos proyectos a base de un documento que se puede lograr hacer con una raspberry y un arduino y de ese documento debemos realizar un proyecto con arduino o raspberry también se puede buscar otro proyecto a base por internet.
+
+# Sesión 14 - Miércoles 27 de septiembre del 2023:
+
+ 
 
