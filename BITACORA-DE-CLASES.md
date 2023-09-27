@@ -77,7 +77,9 @@ Pantalla: Una pantalla es un dispositivo visual que muestra imágenes, texto o i
 
 
 ### INVESTIGAR QUE ES WORKSTATION, MARKDOWN Y SERVIDOR
+
 ### ¿QUÉ ES MARKDOWN?
+
 Markdown es un lenguaje de marcado ligero diseñado para formatear texto de una manera que sea fácil de leer y escribir, y que al mismo tiempo sea fácil de convertir a HTML u otros formatos de presentación. Fue creado por John Gruber y Aaron Swartz en 2004.
 
 Markdown se utiliza comúnmente para escribir documentos simples con formato, como documentos en línea, blogs, mensajes en foros, archivos README en repositorios de código fuente y más. Su popularidad se debe a su simplicidad y facilidad de uso.
@@ -91,7 +93,7 @@ Aquí hay algunos ejemplos de cómo se utiliza Markdown para dar formato al text
 - Elemento 2
 <h4> Énfasis: </h4> Se pueden agregar énfasis a las palabras utilizando asteriscos o guiones bajos, como *énfasis* o _énfasis_.
 
-<h4> Enlaces: <h/4> Los enlaces se crean con la sintaxis [texto del enlace](URL), por ejemplo, [OpenAI](https://www.openai.com).
+<h4> Enlaces: <h/4> Los enlaces se crean con la sintaxis [texto del enlace](URL)
 
 <h4> Imágenes: </h4> Las imágenes se insertan de manera similar a los enlaces, pero precedidas por un signo de exclamación. Por ejemplo, ![Texto alternativo](URL de la imagen).
 
@@ -116,6 +118,7 @@ Las workstations se distinguen de las computadoras personales estándar por vari
 <h4> Sistemas operativos de nivel empresarial: </h4> A menudo, se ejecutan sistemas operativos de nivel empresarial, como Windows Pro o alguna variante de Linux, que ofrecen características de seguridad y administración avanzadas.
 
 En resumen, una workstation es una computadora diseñada para satisfacer las necesidades específicas de usuarios profesionales que requieren un alto rendimiento y capacidad de procesamiento para tareas especializadas. Estas computadoras son comunes en industrias como el diseño gráfico, la ingeniería, la medicina, la arquitectura y otras disciplinas donde la potencia de procesamiento y la confiabilidad son fundamentales.
+
 ### SERVIDOR
 Un servidor es una computadora o un sistema de computadoras que proporciona servicios, recursos o datos a otros dispositivos y programas llamados "clientes". Los servidores están diseñados para funcionar de manera continua y confiable, y están configurados para responder a las solicitudes de los clientes, ya sea para almacenar, procesar o distribuir información o recursos.
 # Sesión 3 - Lunes 21 de agosto del 2023:
