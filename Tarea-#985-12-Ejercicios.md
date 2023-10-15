@@ -36,5 +36,6 @@ JMP @00 000 000
 
 <a href="https://ibb.co/L9cvTgQ"><img src="https://i.ibb.co/kqwMLD3/Nivel-2.png" alt="Nivel-2" border="0"></a>
 
-### Le dejo la URL:
+### Le dejo la URL (Favor de ingresar los códigos que le proporcione):
+
 http://box-256.com/?level=DwAgDiAgDiAgIgoCICAiCgIgICIKAiAgIgoCICAiCgIgICIKAiAgIgoCICAiCgIgICIKAiAgIgoCICAOICAOIPACAA
