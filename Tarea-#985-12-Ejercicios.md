@@ -1,5 +1,19 @@
 # 12 EJERCICIOS
 
+## Nivel 1
+Lo realice de esta manera 
+<Pre>
+ADD @09 001 @09
+ADD @0D -10 @0D
+PIX 0D1 001 000
+PIX 0E2 001 000
+JGR 0DD @09 @00
+FLP @02 @06 001 </pre>
+
+<a href="https://ibb.co/c35QCRb"><img src="https://i.ibb.co/tKfDxnZ/Nivel-1.png" alt="Nivel-1" border="0"></a>
+
+URL del nivel 1:
+http://box-256.com/?level=DwDwBADBBAEKAQQBCgEEAQoBBAEKAQQBCgEEAQoBBAEKAQQBCgEEAQoBBAEKAQQAwQ8A8AQA
 ## Nivel 2
 
 <a href="https://ibb.co/8bjHxpB"><img src="https://i.ibb.co/G9VqMLJ/Nivel-2.png" alt="Nivel-2" border="0"></a>
@@ -36,6 +50,19 @@ JMP @00 000 000
 
 <a href="https://ibb.co/L9cvTgQ"><img src="https://i.ibb.co/kqwMLD3/Nivel-2.png" alt="Nivel-2" border="0"></a>
 
-### Le dejo la URL (Favor de ingresar los códigos que le proporcione):
+URL del Nivel 2 (Favor de ingresar los códigos que le proporcione):
 
 http://box-256.com/?level=DwAgDiAgDiAgIgoCICAiCgIgICIKAiAgIgoCICAiCgIgICIKAiAgIgoCICAiCgIgICIKAiAgIgoCICAOICAOIPACAA
+
+# Nivel 3:
+lo hice de la manera fácil de descifrar los códigos y su ejecución es muy lenta.
+<pre>
+ADD 001 @11 @11
+MUL 088 @11 @12
+DIV @12 080 @12
+ADD 002 @12 @12
+PIX 0FF 000 000 </pre>
+
+<a href="https://ibb.co/5nPFzGw"><img src="https://i.ibb.co/MGm6jZQ/Captura-de-pantalla-2023-10-15-203947.png" alt="Captura-de-pantalla-2023-10-15-203947" border="0"></a>
+
+URL Del Nivel 3:http://box-256.com/?level=IyMjIyMjIyMyMjIyMjIyMiMjIyMjIyMjMjIyMjIyMjIjIyMjIyMjIzIyMjIyMjIyIyMjIyMjIyMyMjIyMjIyMiMjIyMjIyMjMjIyMjIyMjIjIyMjIyMjIzIyMjIyMjIyIyMjIyMjIyMyMjIyMjIyMiMjIyMjIyMjMjIyMjIyMjI
