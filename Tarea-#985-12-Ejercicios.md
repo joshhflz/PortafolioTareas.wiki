@@ -76,3 +76,6 @@ MUL 088 @2F @2F
 PIX *00 001 000
 JGR 080 @2F @00
 PIX *00 00C 000 </pre>
+
+<a href="https://ibb.co/8gdVNKx"><img src="https://i.ibb.co/VYQ8JjC/Captura-de-pantalla-2023-10-15-212138.png" alt="Captura-de-pantalla-2023-10-15-212138" border="0"></a>
+
