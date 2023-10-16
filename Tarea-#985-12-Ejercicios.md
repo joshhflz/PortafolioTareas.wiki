@@ -20,7 +20,7 @@ http://box-256.com/?level=DwDwBADBBAEKAQQBCgEEAQoBBAEKAQQBCgEEAQoBBAEKAQQBCgEEAQ
 
 Yo lo hice de dos maneras le dejare las 2 instrucciones.
 
-### 1ra instrucción
+### 1ra instrucción que realice
 <pre>
 PIX @18 002 000 
 ADD @16 @18 @18
@@ -33,7 +33,7 @@ JMP @00 001 010
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/rsq79y3/Nivel-2.png" alt="Nivel-2" border="0"></a>
 
-### 2da Instrucción
+### 2da Instrucción que realice
 <pre>
 PIX 011 002 000
 ADD @01 @2C @01
@@ -66,3 +66,13 @@ PIX 0FF 000 000 </pre>
 <a href="https://ibb.co/5nPFzGw"><img src="https://i.ibb.co/MGm6jZQ/Captura-de-pantalla-2023-10-15-203947.png" alt="Captura-de-pantalla-2023-10-15-203947" border="0"></a>
 
 URL Del Nivel 3:http://box-256.com/?level=IyMjIyMjIyMyMjIyMjIyMiMjIyMjIyMjMjIyMjIyMjIjIyMjIyMjIzIyMjIyMjIyIyMjIyMjIyMyMjIyMjIyMiMjIyMjIyMjMjIyMjIyMjIjIyMjIyMjIzIyMjIyMjIyIyMjIyMjIyMyMjIyMjIyMiMjIyMjIyMjMjIyMjIyMjI
+
+# Nivel 4
+
+<pre>
+ADD *00 001 *00
+DIV *00 002 @2F
+MUL 088 @2F @2F
+PIX *00 001 000
+JGR 080 @2F @00
+PIX *00 00C 000 </pre>
