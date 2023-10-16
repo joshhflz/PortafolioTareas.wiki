@@ -54,7 +54,7 @@ URL del Nivel 2 (Favor de ingresar los códigos que le proporcione):
 
 http://box-256.com/?level=DwAgDiAgDiAgIgoCICAiCgIgICIKAiAgIgoCICAiCgIgICIKAiAgIgoCICAiCgIgICIKAiAgIgoCICAOICAOIPACAA
 
-# Nivel 3:
+# Nivel 3
 lo hice de la manera fácil de descifrar los códigos y su ejecución es muy lenta.
 <pre>
 ADD 001 @11 @11
