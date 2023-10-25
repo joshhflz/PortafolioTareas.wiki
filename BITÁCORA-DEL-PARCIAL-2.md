@@ -67,3 +67,40 @@ La clase fue utilizada para investigar y ponernos de acuerdo para poder realizar
 
 # Sesión 17 - Lunes 9 de Octubre del 2023:
 
+Se hablo de BOX-256 prácticamente es una maquina de 256 bits en la cual se simula como se describiría directamente la memoria.
+
+BOX-256 es una computadora de fantasía de 8 bits, con 256 bytes de memoria, pantalla de 16x16 colores y 16x16. También es un juego de programación, donde el jugador intenta pasar las pruebas gráficas y optimizar el código a la perfección. El objetivo final es utilizar el menor número posible de ciclos de CPU o líneas de código, mediante el empleo de subprocesos múltiples y otros trucos de optimización.
+
+
+|MOV | PIX | ADD | JMP|
+|-- | -- | -- | --|
+Mover | Pintar | Sumar | Salta
+
+HACER LAS 3 TAREAS
+
+# Sesión 18 - Miércoles 11 de Octubre del 2023:
+
+<a href="https://ibb.co/KGHdQ1T"><img src="https://i.ibb.co/KGHdQ1T/20231016-094117.jpg" alt="20231016-094117" border="0"></a>
+
+Resolvimos dudas acerca del BOX-256.
+
+# Sesión 19 - Lunes 16 de Octubre del 2023:
+
+<a href="https://ibb.co/54rZRTZ"><img src="https://i.ibb.co/jfytrht/20231018-091916.jpg" alt="20231018-091916" border="0"></a>
+
+<a href="https://ibb.co/8MgybFF"><img src="https://i.ibb.co/F64QXGG/20231016-094234.jpg" alt="20231016-094234" border="0"></a>
+
+Hicimos ejemplos en clase.
+
+# Sesión 20 - Miércoles 18 de Octubre del 2023:
+Agarramos la clase para hacer tareas pendientes
+
+# Sesión 21 - Lunes 23 de Octubre del 2023:
+
+De manera grupal nos apoyamos para resolver dudas y ejercicios del BOX-256.
+
+# Sesión 22 - Miércoles 25 de Octubre del 2023:
+
+ 
+
+
