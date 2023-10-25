@@ -59,7 +59,7 @@ Mi equipo esta conformado por
 - Mariana
 - Ruth 
 - Sofia
-y yo.
+- y yo.
 
 # Sesión 16 - Miércoles 4 de Octubre del 2023:
 
